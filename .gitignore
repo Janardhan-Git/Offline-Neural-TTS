@@ -13,3 +13,7 @@ voices/
 # python
 __pycache__/
 *.pyc
+# TTS engine data (DO NOT COMMIT)
+espeak-ng-data/
+piper/
+voices/
