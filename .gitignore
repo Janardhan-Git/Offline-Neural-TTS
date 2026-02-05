@@ -1,0 +1,15 @@
+# virtual env
+.venv/
+venv/
+
+# generated files
+output/
+*.wav
+*.mp3
+
+# models
+voices/
+
+# python
+__pycache__/
+*.pyc

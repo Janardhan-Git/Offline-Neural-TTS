@@ -1,0 +1,6 @@
+streamlit
+soundfile
+pydub
+python-docx
+pypdf
+textract
